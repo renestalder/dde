@@ -8,6 +8,8 @@ function system:update() {
     _logRed "Removing dde (system)"
     system:destroy
 
+    _ensureNetwork
+
     _logYellow "Updating dde repository"
     cd ${ROOT_DIR}
     branch=$(git rev-parse --abbrev-ref HEAD)
